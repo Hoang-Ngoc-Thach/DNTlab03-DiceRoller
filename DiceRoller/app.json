@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Dice Roller",
+    "slug": "dice-roller",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios"]
+  }
+}
